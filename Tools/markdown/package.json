@@ -6,8 +6,8 @@
     "build": "esbuild src/index.js --bundle --minify --format=iife --global-name=BearMD --target=safari16 --legal-comments=eof --outfile=../../Resources/markdown.js"
   },
   "dependencies": {
-    "markdown-it": "15.0.3",
-    "markdown-it-footnote": "4.0.0",
+    "markdown-it": "15.2.2",
+    "markdown-it-footnote": "4.2.0",
     "markdown-it-mark": "4.0.0",
     "markdown-it-sub": "2.0.0",
     "markdown-it-sup": "2.0.0"
